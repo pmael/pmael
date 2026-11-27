@@ -14,7 +14,7 @@
 
 ```console
 mael@linux:~$ whoami
-Maël Pompilius — Software Engineering student @ Epitech 🇫🇷
+Maël Pompilius — Software Engineering Graduated from Epitech 🇫🇷
 
 mael@linux:~$ cat focus.txt
 → Systems programming in C
@@ -84,10 +84,10 @@ vim   # VS Code when nobody's looking
   </tr>
   <tr>
     <td width="110" align="center">
-      <img src="./assets/planytrip.png" width="80" height="80" alt="PlanyTrip logo"/>
+      <a href="https://github.com/pmael/planytrip"><img src="./assets/planytrip.png" width="80" height="80" alt="PlanyTrip logo"/></a>
     </td>
     <td>
-      <b>PlanyTrip</b> &nbsp;·&nbsp; <sub>Personal project</sub><br/>
+       <a href="https://github.com/pmael/planytrip"><b>PlanyTrip</b></a> &nbsp;·&nbsp; <sub>Personal project</sub><br/>
       Plan a group trip where everyone fits the budget. Each friend enters their home city, budget and dates; the app gathers flights, trains and stays, computes the real cost for <i>each</i> guest, scores comfort, and the AI recommends the destination that works for the whole group — with the reasoning behind every number.<br/><br/>
       <img src="https://shieldcn.dev/badge/Next.js.svg?variant=secondary&size=xs&mode=dark&logo=nextdotjs&logoColor=6FB18F"/>
       <img src="https://shieldcn.dev/badge/TypeScript.svg?variant=secondary&size=xs&mode=dark&logo=typescript&logoColor=6FB18F"/>
